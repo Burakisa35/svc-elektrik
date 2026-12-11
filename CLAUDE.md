@@ -54,6 +54,7 @@ Arayüz ve dokümanlar Türkçe. Kısa, doğrudan, dolgusuz. Kod yorumları Tür
 
 ## Komutlar
 
+🔴 **BİTMEMİŞ GÖREV VAR (2026-12-11):** `AKTIF.md` → "DURUM — HENÜZ BİTMEDİ" (0008 ve 0006 canlıda değil, bozma.sh güncellenmedi, dilim 1'in API/ekran/telefon adımları). Her oturumda Burak'a hatırlat; liste boşalınca bu satırı sil.
 **Oturum başı (Code):** `AKTIF.md`, `TESLIMLER.md` ve `git log --oneline -10` okunur, sonra `bash araclar/dogrula.sh` çalıştırılır. KALDI satırı varken yeni iş açılmaz. Aktif iş kapanmadan yeni iş başlamaz; yeni fikir ya da brief `AKTIF.md` "Bekleyenler"e yazılır (Burak, 2026-11-07).
 **Teslim:** bir madde ancak kanıtı (komut çıktısı ya da commit) varsa "teslim edildi" yazılır. Kapanış kararı denetleyenindir (`TESLIMLER.md` "Denetim" sütunu).
 **Belirti, yeni özellik, iyileştirme, regresyon (Code):** yöntem `.claude/skills/kod-analizi/SKILL.md` (Belirti → Kanıt → Ishikawa → 5 Neden → RCA → FMEA → Düzeltme → Doğrulama → Öğrenim). İlk bakış `araclar/teshis/BELIRTILER.md`; kayıt `araclar/teshis/_SABLON.md` ile `T-NNN`. Ölçülmeyen neden ADAY kalır; `node araclar/teshis.mjs` denetler. Açık adaylar: `araclar/teshis/ADAYLAR.md`.

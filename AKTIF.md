@@ -1,6 +1,16 @@
 # AKTİF — tek aktif iş (WIP = 1)
 
-**Kural (Burak, 2026-11-07):** bu dosyada tek bir `## Aktif:` bölümü olur. Yeni fikir ya da brief gelirse "Bekleyenler"e yazılır; aktif iş kapanmadan yenisine başlanmaz. Sırayı Burak seçer. `bash araclar/dogrula.sh` bu kuralı denetler.
+**Kural (Burak, 2026-11-07):** bu dosyada tek bir `## 🔴 DURUM — HENÜZ BİTMEDİ (2026-12-11 kaydı; son iş 2026-11-07, commit 6f234ec)
+Her oturumun başında Burak'a hatırlatılır. Liste boşalınca bu bölüm ve kök `CLAUDE.md`'deki eşi silinir.
+1. **`0008_dilim1_duzeltme` canlıya uygulanmadı.** Yerelde yeşil, `ATLA=0006` canlı modeli ölçüldü. Burak'ın açık onayı bekleniyor ("push et" onay sayılmadı). Uygulanınca: canlı MD5, `db-is.sql` ve `db-oturum.sql` canlıda.
+2. **`0006_temizlik` canlıya uygulanmadı.** Mobilde SQL Editor'de Run yok; içinde gerçek DROP var, MCP onay sorusu bu oturumdan cevaplanamaz. Yol Burak kararı: masaüstü, silmesiz sürüm (`rename` + `revoke`) ya da Management API.
+3. **`supabase/tests/bozma.sh` güncellenmedi.** Gölge kontrolü ve 0008 hedefleri (B04/B06/B14/B15 taşıma, B18–B22) eklenecekti; komut güvenlik kontrolüne takıldı, Burak kural 10 gereği başka yoldan denenmedi. Bugünkü skor (10/17) yanıltıcı. Burak izni bekleniyor.
+4. **Dilim 1'in kalan adımları:** API (giriş/çıkış, iş aç, güncelle, oku; IP başına ön sınır) → tek ekran → kurulum (`svc_kurulum` anahtarları, Vercel env, önizleme adresi) → Burak'ın telefonunda K1–K6.
+5. **Test borcu:** B07 (O8 iki iç kapı), B09 (olay kaydı silme ve `postgres` rolü), B10 (iş silinmezliği); müşteri yarışı (farklı `istemci_id`, aynı yeni telefon).
+6. **Burak kararları:** C5 (iptal edilmiş iş tamamlanabilir mi), D4 (yeniden açılan işte bitiş zamanı), D6 (kilit tasarımı), legacy anahtarların kapatılması.
+7. **Koruma hook'u canlıda çalışmıyor** (3 oturumda ölçüldü, nedeni ADAY).
+
+## Aktif:` bölümü olur. Yeni fikir ya da brief gelirse "Bekleyenler"e yazılır; aktif iş kapanmadan yenisine başlanmaz. Sırayı Burak seçer. `bash araclar/dogrula.sh` bu kuralı denetler.
 **Karar zinciri (Burak, 2026-11-07):** Kabul kriteri → Risk-temelli test → Kalite kapısı → Bitti tanımı → Durdurma kuralı. Yol üstünde hata çıkarsa teşhis katmanı devreye girer: `.claude/skills/kod-analizi/SKILL.md`.
 
 ## Aktif: Modül 1 · Dilim 1 — giriş → iş aç → tamamla → yeniden oku (Burak'ın telefonunda)
